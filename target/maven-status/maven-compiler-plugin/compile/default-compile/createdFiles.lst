@@ -1,0 +1,11 @@
+ec\edu\espoch\proyectointegradorpao2\model\objeto\Funcion.class
+ec\edu\espoch\proyectointegradorpao2\model\interfaz\IFuncion.class
+ec\edu\espoch\proyectointegradorpao2\App.class
+ec\edu\espoch\proyectointegradorpao2\controller\interfaces\TrabajoController.class
+ec\edu\espoch\proyectointegradorpao2\controller\usecase\ControllerFuncion.class
+ec\edu\espoch\proyectointegradorpao2\model\implementacion\Funciones.class
+ec\edu\espoch\proyectointegradorpao2\controller\interfaces\HerramientasAdministradorController.class
+module-info.class
+ec\edu\espoch\proyectointegradorpao2\controller\interfaces\EnergiaPotencialController.class
+ec\edu\espoch\proyectointegradorpao2\controller\interfaces\FuerzaController.class
+ec\edu\espoch\proyectointegradorpao2\controller\interfaces\InicioController.class

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="15" stylesheets="@estilos/style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.proyectointegradorpao2.controller.interfaces.EnergiaPotencialController">
+    <children>
+        <Label styleClass="title-label" text="Energía Potencial (U = -∫ F dx)" />
+        
+        <HBox alignment="CENTER" spacing="30">
+            <VBox alignment="CENTER" spacing="5">
+                <Region prefHeight="25.0" /> 
+                <ImageView fitHeight="60" pickOnBounds="true" preserveRatio="true">
+                    <Image url="@integral.png" />
+                </ImageView>
+                <Region prefHeight="25.0" />
+            </VBox>
+
+            <VBox spacing="10">
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <Label styleClass="section-label" text="Terminos" />
+                    <TextField fx:id="tfTerminos" prefWidth="50" />
+                    <Button onAction="#handleDefinirGrado" text="Definir" />
+                </HBox>
+                <HBox alignment="CENTER" spacing="5">
+                    <TextField fx:id="tfConstante" prefWidth="50" promptText="C" />
+                    <Label style="-fx-text-fill: white;" text="X^" />
+                    <TextField fx:id="tfExponenteVariable" prefWidth="50" promptText="E" />
+                    <Button onAction="#agregarTermino" text="Añadir Termino" />
+                </HBox>
+            </VBox>
+        </HBox>
+
+        <Label fx:id="lbFuncion" styleClass="section-label" text="F(x) = ..." />
+
+        <VBox alignment="CENTER" maxWidth="435.0" prefHeight="75.0" prefWidth="435.0" styleClass="result-box">
+            <Label styleClass="section-label" text="Energía Potencial (U):" />
+            <Label fx:id="lbResEnergia" styleClass="result-text" text="Esperando integración..." />
+        </VBox>
+
+        <HBox alignment="CENTER" spacing="20">
+            <Button onAction="#volverMenu" styleClass="btn-nav" text="Menú" />
+            <Button onAction="#calcularEnergia" prefWidth="150" text="Calcular Energía" />
+        </HBox>
+    </children>
+    <padding><Insets bottom="25" left="25" right="25" top="25" /></padding>
+</VBox>

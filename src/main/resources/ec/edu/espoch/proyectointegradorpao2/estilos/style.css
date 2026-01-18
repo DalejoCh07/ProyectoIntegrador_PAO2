@@ -1,0 +1,57 @@
+.root {
+    -fx-background-color: #1e272e; /* Fondo oscuro profesional */
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Títulos principales */
+.title-label {
+    -fx-text-fill: #00d8d6;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Etiquetas de sección */
+.label {
+    -fx-text-fill: #d2dae2;
+    -fx-font-size: 14px;
+}
+
+/* Campos de texto */
+.text-field {
+    -fx-background-color: #485460;
+    -fx-text-fill: white;
+    -fx-border-color: #05c46b;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+/* Botones de acción */
+.button {
+    -fx-background-color: #05c46b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+    -fx-padding: 8 15;
+}
+
+.button:hover { -fx-background-color: #0be881; }
+
+.btn-nav {
+    -fx-background-color: #3c6382;
+}
+
+/* Contenedor de resultados */
+.result-box {
+    -fx-background-color: #2f3542;
+    -fx-padding: 15;
+    -fx-background-radius: 10;
+    -fx-border-color: #ffa801;
+    -fx-border-width: 2;
+}
+
+.result-text {
+    -fx-text-fill: #ffa801;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}

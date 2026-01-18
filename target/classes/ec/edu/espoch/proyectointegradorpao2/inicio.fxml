@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="30" stylesheets="@estilos/style.css" xmlns="http://javafx.com/javafx/13" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.proyectointegradorpao2.controller.interfaces.InicioController">
+    <children>
+        <Label text="SISTEMA DE CÁLCULO FÍSICO" styleClass="title-label" />
+        
+        <VBox spacing="15" alignment="CENTER" maxWidth="300">
+            <Button text="Módulo de Fuerza (Derivadas)" prefWidth="250" onAction="#fuerza" />
+            <Button text="Energía Potencial (Integrales)" prefWidth="250" onAction="#energia" />
+            <Button text="Trabajo Mecánico (Definidas)" prefWidth="250" onAction="#trabajo" />
+        </VBox>
+
+        <Separator maxWidth="200" style="-fx-opacity: 0.3;" />
+
+        <Button text="Herramientas de Administrador" styleClass="btn-nav" prefWidth="220" onAction="#adminTools" />
+    </children>
+    <padding><Insets top="40" bottom="40" left="40" right="40"/></padding>
+</VBox>

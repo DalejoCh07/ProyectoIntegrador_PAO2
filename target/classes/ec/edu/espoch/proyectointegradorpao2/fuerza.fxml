@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="20" stylesheets="@estilos/style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.proyectointegradorpao2.controller.interfaces.FuerzaController">
+    <Label styleClass="title-label" text="Cálculo de Fuerza" />
+    
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="Terminos" />
+        <TextField fx:id="tfTerminos" prefWidth="50" />
+        <Button onAction="#handleDefinirGrado" text="Definir" />
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="10" style="-fx-background-color: #2f3542; -fx-padding: 10; -fx-background-radius: 5;">
+        <TextField fx:id="tfConstante" prefWidth="60" promptText="C" />
+        <Label style="-fx-font-weight: bold;" text="X^" />
+        <TextField fx:id="tfExponenteVariable" prefWidth="50" promptText="E" />
+        <Button onAction="#agregarTermino" styleClass="btn-primary" text="Añadir Término" />
+    </HBox>
+
+    <VBox maxWidth="350" spacing="5" styleClass="result-box">
+        <Label text="Energía Potencial U(x) ingresada:" />
+        <Label fx:id="lbFuncion" style="-fx-text-fill: #05c46b;" text="..." />
+        <Separator prefWidth="200" style="-fx-padding: 5 0;" />
+        <Label text="Fuerza Resultante F(x):" />
+        <Label fx:id="lbResFuerza" styleClass="result-text" text="Esperando derivación..." />
+    </VBox>
+
+    <HBox alignment="CENTER" spacing="20">
+        <Button onAction="#volverMenu" styleClass="btn-nav" text="Volver" />
+        <Button onAction="#calcularFuerza" prefWidth="150" text="Derivar Función" />
+    </HBox>
+</VBox>
